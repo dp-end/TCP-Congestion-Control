@@ -1,0 +1,13 @@
+# NewReno-specific partial ACK test
+# After 3 DUPACKs, ACK 5 and ACK 7 are partial ACKs; ACK 9 is a full ACK.
+ACK 1
+ACK 2
+ACK 3
+ACK 4
+DUPACK 4
+DUPACK 4
+DUPACK 4
+ACK 5
+ACK 7
+ACK 9
+ACK 10

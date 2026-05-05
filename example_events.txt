@@ -1,0 +1,13 @@
+# General test: growth, triple duplicate ACK, recovery, timeout
+ACK 1
+ACK 2
+ACK 3
+ACK 4
+DUPACK 4
+DUPACK 4
+DUPACK 4
+ACK 5
+ACK 6
+TIMEOUT
+ACK 7
+ACK 8

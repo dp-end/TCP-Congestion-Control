@@ -1,0 +1,2 @@
+# Routing test from node F to node E
+SEND E hello_from_F_to_E
